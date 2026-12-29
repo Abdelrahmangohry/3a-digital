@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3A Digital — Abdelrahman Abdelhakim | React Native CLI Kits &amp; Mobile Engineering</title>
+  <meta
+    name="description"
+    content="3A Digital by Abdelrahman Abdelhakim — Production-ready React Native CLI + TypeScript + Redux Toolkit mobile app kits (E-Commerce & Fintech) and senior mobile engineering."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="bg-glow bg-glow-1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow-2" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="3A Digital Home">
+        <span class="brand-mark">3A</span>
+        <span class="brand-text">3A Digital</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#showcase" data-i18n="nav.showcase">UI Gallery</a>
+        <a href="#products" data-i18n="nav.products">Kits</a>
+        <a href="#track-record" data-i18n="nav.trackRecord">Live Apps</a>
+        <a href="#services" data-i18n="nav.services">Collaborate</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="langToggle" class="icon-btn" type="button" title="Switch Language / تغيير اللغة">
+          العربية
+        </button>
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Toggle color theme" title="Toggle Theme">
+          <span class="theme-icon">☀</span>
+        </button>
+        <a
+          class="btn btn-whatsapp btn-sm"
+          href="https://wa.me/2011111152528?text=Hi%20Abdelrahman%2C%20I%20visited%203A%20Digital%20and%20would%20like%20to%20discuss%20a%20React%20Native%20project%20or%20kit."
+          target="_blank"
+          rel="noreferrer"
+          data-i18n="nav.whatsapp"
+        >
+          WhatsApp
+        </a>
+        <button class="btn btn-primary btn-sm" type="button" data-open-modal="hire" data-i18n="nav.hire">
+          Get in Touch
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="status-pill">
+            <span class="status-dot"></span>
+            <span data-i18n="hero.badge">3A Digital • Open-Source React Native CLI Kits &amp; Mobile UI Lab</span>
+          </div>
+
+          <h1 class="hero-title" data-i18n="hero.title">
+            Production-Ready <span class="gradient-text">React Native CLI</span> Kits &amp; Mobile Engineering
+          </h1>
+
+          <p class="hero-subtitle" data-i18n="hero.subtitle">
+            Founded by Abdelrahman Abdelhakim—combining 3+ years of React Native CLI &amp; Android (Kotlin) engineering with prior UI/Visual Design leadership (OPPO, Hindawi) to deliver high-craft mobile apps and templates.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#showcase" class="btn btn-primary" data-i18n="hero.ctaPrimary">
+              View UI Designs &amp; Kits
+            </a>
+            <a
+              href="https://wa.me/2011111152528?text=Hi%20Abdelrahman%2C%20I%20saw%203A%20Digital%20and%20want%20to%20discuss%20a%20project."
+              target="_blank"
+              rel="noreferrer"
+              class="btn btn-whatsapp"
+              data-i18n="hero.ctaWhatsapp"
+            >
+              Chat on WhatsApp
+            </a>
+            <button class="btn btn-secondary" type="button" data-open-modal="hire" data-i18n="hero.ctaSecondary">
+              Contact 3A Digital
+            </button>
+          </div>
+
+          <div class="stack-row" aria-label="Core Technology Stack">
+            <span class="stack-chip">React Native CLI</span>
+            <span class="stack-chip">TypeScript</span>
+            <span class="stack-chip">Redux Toolkit</span>
+            <span class="stack-chip">StyleSheet Tokens</span>
+            <span class="stack-chip">Kotlin / Android</span>
+            <span class="stack-chip">Arabic RTL / LTR</span>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric">
+              <strong>32+ UI</strong>
+              <span data-i18n="hero.metric1">Open-Source Pure StyleSheet Components</span>
+            </div>
+            <div class="metric">
+              <strong>UI + Code</strong>
+              <span data-i18n="hero.metric2">Ex-Visual Design Lead (OPPO, Hindawi)</span>
+            </div>
+            <div class="metric">
+              <strong>EN + AR</strong>
+              <span data-i18n="hero.metric3">Full RTL &amp; Dark/Light Architecture</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Mobile Preview -->
+        <div class="hero-visual">
+          <div class="preview-tabs" role="tablist" aria-label="Interactive Kit Preview">
+            <button class="preview-tab active" type="button" data-preview="ecommerce" role="tab" aria-selected="true">
+              ShopFlow (E-Commerce)
+            </button>
+            <button class="preview-tab" type="button" data-preview="fintech" role="tab" aria-selected="false">
+              VaultPay (Fintech)
+            </button>
+            <button class="preview-tab" type="button" data-preview="core" role="tab" aria-selected="false">
+              3A Core (Free)
+            </button>
+          </div>
+
+          <div class="phone-frame">
+            <div class="phone-notch"></div>
+            <div class="phone-status">
+              <span>9:41</span>
+              <span class="phone-status-right">5G • 100%</span>
+            </div>
+
+            <!-- Screen 1: E-Commerce -->
+            <div class="phone-screen active" id="screen-ecommerce">
+              <div class="app-header">
+                <div>
+                  <div class="app-muted" data-i18n="demo.ecomGreeting">Discover</div>
+                  <div class="app-title">ShopFlow</div>
+                </div>
+                <button class="cart-pill" id="demoCartBtn" type="button">
+                  🛒 <span id="demoCartCount">2</span>
+                </button>
+              </div>
+
+              <div class="app-search" data-i18n="demo.ecomSearch">Search sneakers, watches...</div>
+
+              <div class="app-chips">
+                <span class="chip-mini active" data-i18n="demo.ecomAll">All</span>
+                <span class="chip-mini" data-i18n="demo.ecomTech">Tech</span>
+                <span class="chip-mini" data-i18n="demo.ecomStyle">Style</span>
+              </div>
+
+              <div class="ecom-cards">
+                <div class="ecom-card">
+                  <div class="ecom-thumb thumb-1">🎧</div>
+                  <div class="ecom-name">AirPulse Pro</div>
+                  <div class="ecom-bottom">
+                    <span class="ecom-price">$149</span>
+                    <button class="add-mini" type="button" data-add-cart>+</button>
+                  </div>
+                </div>
+                <div class="ecom-card">
+                  <div class="ecom-thumb thumb-2">⌚</div>
+                  <div class="ecom-name">Chrono S4</div>
+                  <div class="ecom-bottom">
+                    <span class="ecom-price">$229</span>
+                    <button class="add-mini" type="button" data-add-cart>+</button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="app-banner">
+                <div>
+                  <strong data-i18n="demo.ecomBannerTitle">Redux Cart Slice Ready</strong>
+                  <div class="app-muted" data-i18n="demo.ecomBannerSub">Tap + to test live state</div>
+                </div>
+                <span class="badge-mini">TS</span>
+              </div>
+            </div>
+
+            <!-- Screen 2: Fintech -->
+            <div class="phone-screen" id="screen-fintech">
+              <div class="app-header">
+                <div>
+                  <div class="app-muted" data-i18n="demo.finBalanceLabel">Total Balance</div>
+                  <div class="app-title">$24,850.00</div>
+                </div>
+                <span class="badge-green">+12.4%</span>
+              </div>
+
+              <div class="virtual-card" id="demoVirtualCard" title="Click to toggle card style">
+                <div class="vcard-top">
+                  <span>3A VaultPay</span>
+                  <span>VISA</span>
+                </div>
+                <div class="vcard-num">•••• •••• •••• 4829</div>
+                <div class="vcard-bottom">
+                  <span>ABDELRAHMAN A.</span>
+                  <span>09/29</span>
+                </div>
+              </div>
+
+              <div class="chart-box">
+                <div class="chart-head">
+                  <span data-i18n="demo.finSpending">Weekly Activity</span>
+                  <span class="app-muted">Reanimated</span>
+                </div>
+                <div class="mini-bars">
+                  <div class="bar" style="height: 45%"></div>
+                  <div class="bar" style="height: 70%"></div>
+                  <div class="bar active" style="height: 92%"></div>
+                  <div class="bar" style="height: 58%"></div>
+                  <div class="bar" style="height: 78%"></div>
+                  <div class="bar" style="height: 64%"></div>
+                </div>
+              </div>
+
+              <div class="tx-row">
+                <span>⚡ Stripe Payout</span>
+                <strong class="tx-pos">+$1,420</strong>
+              </div>
+              <div class="tx-row">
+                <span>☁ Cloud Hosting</span>
+                <strong class="tx-neg">-$29</strong>
+              </div>
+            </div>
+
+            <!-- Screen 3: Core Starter -->
+            <div class="phone-screen" id="screen-core">
+              <div class="app-header">
+                <div>
+                  <div class="app-muted">Open Source Starter</div>
+                  <div class="app-title">3A RN Core</div>
+                </div>
+                <span class="badge-mini">MIT</span>
+              </div>
+
+              <div class="code-card">
+                <div class="code-line"><span class="c-key">src/</span></div>
+                <div class="code-line">├── <span class="c-acc">store/</span> (Redux Toolkit)</div>
+                <div class="code-line">├── <span class="c-acc">theme/</span> (StyleSheet Tokens)</div>
+                <div class="code-line">├── <span class="c-acc">i18n/</span> (EN + AR RTL)</div>
+                <div class="code-line">├── <span class="c-acc">components/</span> (UI Kit)</div>
+                <div class="code-line">└── <span class="c-acc">services/</span> (Typed API)</div>
+              </div>
+
+              <div class="core-checks">
+                <div class="core-check">✓ Strict TypeScript Config</div>
+                <div class="core-check">✓ Dark &amp; Light Theme Hooks</div>
+                <div class="core-check">✓ 32+ Production UI Components</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEW: Real High-Craft UI Showcase Gallery -->
+    <section id="showcase" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="showcase.eyebrow">Real UI Craftsmanship</span>
+          <h2 class="section-title" data-i18n="showcase.title">Inspect the Actual Mobile UI Screens</h2>
+          <p class="section-desc" data-i18n="showcase.desc">
+            Designed with a visual design background and engineered with pure React Native StyleSheet. Click any showcase to zoom in fullscreen.
+          </p>
+        </div>
+
+        <div class="showcase-grid">
+          <figure class="showcase-card" data-lightbox="./assets/shopflow-showcase.svg" data-caption="ShopFlow Pro — E-Commerce React Native CLI UI Kit">
+            <div class="showcase-img-wrap">
+              <img src="./assets/shopflow-showcase.svg" alt="ShopFlow Pro E-Commerce Mobile App UI Screens" loading="lazy" />
+              <span class="zoom-badge" data-i18n="showcase.zoom">Click to Zoom ⤢</span>
+            </div>
+            <figcaption class="showcase-caption">
+              <div>
+                <strong>ShopFlow Pro — E-Commerce UI</strong>
+                <span data-i18n="showcase.cap1">Home Discovery • Product Details • Cart &amp; Checkout</span>
+              </div>
+              <span class="tag tag-hot">E-Commerce</span>
+            </figcaption>
+          </figure>
+
+          <figure class="showcase-card" data-lightbox="./assets/vaultpay-showcase.svg" data-caption="VaultPay Pro — Fintech & Digital Wallet React Native CLI UI Kit">
+            <div class="showcase-img-wrap">
+              <img src="./assets/vaultpay-showcase.svg" alt="VaultPay Pro Fintech Digital Wallet Mobile App UI Screens" loading="lazy" />
+              <span class="zoom-badge" data-i18n="showcase.zoom">Click to Zoom ⤢</span>
+            </div>
+            <figcaption class="showcase-caption">
+              <div>
+                <strong>VaultPay Pro — Fintech &amp; Wallet UI</strong>
+                <span data-i18n="showcase.cap2">Virtual Cards • Cashflow Analytics • Instant Transfers</span>
+              </div>
+              <span class="tag tag-new">Fintech</span>
+            </figcaption>
+          </figure>
+
+          <figure class="showcase-card showcase-wide" data-lightbox="./assets/rncore-showcase.svg" data-caption="3A RN Core — Open Source StyleSheet Design System, Dark/Light & Arabic RTL">
+            <div class="showcase-img-wrap">
+              <img src="./assets/rncore-showcase.svg" alt="3A RN Core Design System Dark Light RTL Components" loading="lazy" />
+              <span class="zoom-badge" data-i18n="showcase.zoom">Click to Zoom ⤢</span>
+            </div>
+            <figcaption class="showcase-caption">
+              <div>
+                <strong>3A RN Core — Open Source Foundation &amp; Design System</strong>
+                <span data-i18n="showcase.cap3">Dark/Light StyleSheet Engine • Arabic RTL / English LTR • Redux Toolkit Architecture</span>
+              </div>
+              <span class="tag tag-free">Open Source</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="products.eyebrow">Digital Products</span>
+          <h2 class="section-title" data-i18n="products.title">Built for React Native CLI Developers &amp; Startups</h2>
+          <p class="section-desc" data-i18n="products.desc">
+            Start free with our open-source foundation, or ship weeks faster with our complete E-Commerce and Fintech kits.
+          </p>
+        </div>
+
+        <div class="cards-grid">
+          <!-- Free Open Source Kit -->
+          <article class="product-card">
+            <img class="product-thumb" src="./assets/rncore-showcase.svg" alt="3A RN Core Preview" loading="lazy" />
+            <div class="card-top">
+              <span class="tag tag-free" data-i18n="products.freeTag">Free • Open Source</span>
+              <span class="price">$0</span>
+            </div>
+            <h3>3A RN Core Starter</h3>
+            <p class="card-desc" data-i18n="products.coreDesc">
+              Clean React Native CLI + TypeScript starter with Redux Toolkit, StyleSheet Theme Engine, RTL/LTR switching, and 32+ production UI components.
+            </p>
+            <ul class="feature-list">
+              <li data-i18n="products.coreF1">32+ Pure StyleSheet UI components (OTP, PinPad, Charts, Sheets)</li>
+              <li data-i18n="products.coreF2">Redux Toolkit store + typed hooks</li>
+              <li data-i18n="products.coreF3">Dark/Light StyleSheet design tokens</li>
+              <li data-i18n="products.coreF4">Arabic RTL + English LTR ready</li>
+            </ul>
+            <a
+              class="btn btn-secondary btn-full"
+              href="https://github.com/Abdelrahmangohry/3a-rn-core-kit"
+              target="_blank"
+              rel="noreferrer"
+              data-i18n="products.coreCta"
+            >
+              View Free Repo on GitHub ↗
+            </a>
+          </article>
+
+          <!-- Product 1: E-Commerce -->
+          <article class="product-card featured">
+            <img class="product-thumb" src="./assets/shopflow-showcase.svg" alt="ShopFlow Pro Preview" loading="lazy" />
+            <div class="card-top">
+              <span class="tag tag-hot" data-i18n="products.ecomTag">Most Popular • Early Access</span>
+              <div class="price-wrap">
+                <span class="price-old">$69</span>
+                <span class="price">$49</span>
+              </div>
+            </div>
+            <h3>ShopFlow Pro — E-Commerce Kit</h3>
+            <p class="card-desc" data-i18n="products.ecomDesc">
+              Complete modern shopping app template for iOS &amp; Android—engineered to connect cleanly to Shopify, WooCommerce, or your custom REST API.
+            </p>
+            <ul class="feature-list">
+              <li data-i18n="products.ecomF1">25+ polished screens (Home, Filters, Cart, Checkout, Orders)</li>
+              <li data-i18n="products.ecomF2">Redux Toolkit slices for Auth, Cart, Wishlist &amp; Catalog</li>
+              <li data-i18n="products.ecomF3">Pure StyleSheet tokens &amp; smooth transitions</li>
+              <li data-i18n="products.ecomF4">Full Arabic RTL &amp; English LTR + Documentation</li>
+            </ul>
+            <button
+              class="btn btn-primary btn-full"
+              type="button"
+              data-open-modal="waitlist"
+              data-product="ShopFlow Pro — E-Commerce Kit ($49 Early Access)"
+              data-i18n="products.ecomCta"
+            >
+              Join Early Access (Save 30%)
+            </button>
+          </article>
+
+          <!-- Product 2: Fintech -->
+          <article class="product-card">
+            <img class="product-thumb" src="./assets/vaultpay-showcase.svg" alt="VaultPay Pro Preview" loading="lazy" />
+            <div class="card-top">
+              <span class="tag tag-new" data-i18n="products.finTag">Coming Next • Early Access</span>
+              <div class="price-wrap">
+                <span class="price-old">$79</span>
+                <span class="price">$59</span>
+              </div>
+            </div>
+            <h3>VaultPay Pro — Fintech &amp; Wallet Kit</h3>
+            <p class="card-desc" data-i18n="products.finDesc">
+              High-craft digital wallet, card management, and expense analytics template built with fluid interactions and strict TypeScript.
+            </p>
+            <ul class="feature-list">
+              <li data-i18n="products.finF1">20+ screens (Cards, Transfers, Analytics, Biometric PIN)</li>
+              <li data-i18n="products.finF2">Virtual cards &amp; interactive spending charts</li>
+              <li data-i18n="products.finF3">Redux Toolkit transactions, wallets &amp; budget state</li>
+              <li data-i18n="products.finF4">Dark-first luxury StyleSheet design system</li>
+            </ul>
+            <button
+              class="btn btn-secondary btn-full"
+              type="button"
+              data-open-modal="waitlist"
+              data-product="VaultPay Pro — Fintech Kit ($59 Early Access)"
+              data-i18n="products.finCta"
+            >
+              Join Early Access (Save 25%)
+            </button>
+          </article>
+        </div>
+
+        <!-- Bundle Banner -->
+        <div class="bundle-banner">
+          <div class="bundle-copy">
+            <span class="tag tag-hot" data-i18n="bundle.tag">Founder's Bundle • Best Value</span>
+            <h3 data-i18n="bundle.title">Get Both ShopFlow Pro + VaultPay Pro Together</h3>
+            <p data-i18n="bundle.desc">
+              Full source code for both React Native CLI + TypeScript templates, commercial client license, and lifetime updates.
+            </p>
+          </div>
+          <div class="bundle-action">
+            <div class="bundle-price">
+              <span class="price-old">$148</span>
+              <span class="price">$89</span>
+            </div>
+            <button
+              class="btn btn-primary"
+              type="button"
+              data-open-modal="waitlist"
+              data-product="3A Complete Bundle — ShopFlow + VaultPay ($89)"
+              data-i18n="bundle.cta"
+            >
+              Reserve Bundle Deal
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEW: Proven Track Record & Real Live Apps from CV -->
+    <section id="track-record" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="track.eyebrow">Proven Production Track Record</span>
+          <h2 class="section-title" data-i18n="track.title">Real Apps Shipped to the App Store &amp; Google Play</h2>
+          <p class="section-desc" data-i18n="track.desc">
+            Every kit and client engagement is backed by real-world production apps delivered by Abdelrahman Abdelhakim.
+          </p>
+        </div>
+
+        <div class="cards-grid">
+          <article class="proof-card">
+            <div class="card-top">
+              <span class="tag tag-hot">React Native</span>
+              <span class="store-pill">App Store Live ↗</span>
+            </div>
+            <h3 data-i18n="track.app1Title">Egyptian Opera House App</h3>
+            <p class="card-desc" data-i18n="track.app1Desc">
+              Official cross-platform mobile application built with React Native and published live on the Apple App Store.
+            </p>
+            <a
+              class="btn btn-secondary btn-full"
+              href="https://apps.apple.com/eg/app/id6738866548"
+              target="_blank"
+              rel="noreferrer"
+              data-i18n="track.viewAppStore"
+            >
+              View Live on App Store ↗
+            </a>
+          </article>
+
+          <article class="proof-card">
+            <div class="card-top">
+              <span class="tag tag-new">React Native</span>
+              <span class="store-pill">Production App</span>
+            </div>
+            <h3 data-i18n="track.app2Title">Hawar Club App</h3>
+            <p class="card-desc" data-i18n="track.app2Desc">
+              Member-facing sports club application featuring integrated member services, authentication, payment flows, and push notifications.
+            </p>
+            <button
+              class="btn btn-secondary btn-full"
+              type="button"
+              data-open-modal="hire"
+              data-product="Similar App to Hawar Club (React Native)"
+              data-i18n="track.askSimilar"
+            >
+              Build a Similar App
+            </button>
+          </article>
+
+          <article class="proof-card">
+            <div class="card-top">
+              <span class="tag tag-free">Flutter &amp; Kotlin</span>
+              <span class="store-pill">Google Play Live ↗</span>
+            </div>
+            <h3 data-i18n="track.app3Title">Mathani Quran App &amp; Native Android</h3>
+            <p class="card-desc" data-i18n="track.app3Desc">
+              Live Quran application on Google Play alongside native Kotlin (Jetpack Compose, Retrofit, Room) Chat &amp; Medical apps.
+            </p>
+            <a
+              class="btn btn-secondary btn-full"
+              href="https://play.google.com/store/apps/details?id=com.Mdarat.Mathani"
+              target="_blank"
+              rel="noreferrer"
+              data-i18n="track.viewPlayStore"
+            >
+              View Live on Google Play ↗
+            </a>
+          </article>
+        </div>
+
+        <!-- Founder Experience Strip -->
+        <div class="credibility-strip">
+          <div class="cred-item">
+            <strong data-i18n="cred.c1Title">3S Software</strong>
+            <span data-i18n="cred.c1Sub">React Native Mobile Developer (iOS &amp; Android)</span>
+          </div>
+          <div class="cred-item">
+            <strong data-i18n="cred.c2Title">Flothers</strong>
+            <span data-i18n="cred.c2Sub">Native Android Developer (Kotlin &amp; Jetpack Compose)</span>
+          </div>
+          <div class="cred-item">
+            <strong data-i18n="cred.c3Title">OPPO &amp; Hindawi</strong>
+            <span data-i18n="cred.c3Sub">Prior Visual &amp; UI Design Leadership Background</span>
+          </div>
+          <div class="cred-item">
+            <strong data-i18n="cred.c4Title">Anthropic Certified</strong>
+            <span data-i18n="cred.c4Sub">Claude Code 101 &amp; AI-Accelerated Delivery</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section (For Companies & Startups) -->
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow" data-i18n="services.eyebrow">Architecture &amp; Custom Kits</span>
+          <h2 class="section-title" data-i18n="services.title">How 3A Digital Accelerates Mobile Teams</h2>
+          <p class="section-desc" data-i18n="services.desc">
+            From open-source foundations to tailored React Native CLI architectures—built for clean scaling on iOS and Android.
+          </p>
+        </div>
+
+        <div class="cards-grid">
+          <div class="service-card">
+            <span class="service-num">01</span>
+            <h3 data-i18n="services.s1Title">Production Starter Architecture</h3>
+            <p data-i18n="services.s1Desc">
+              Kick off new iOS &amp; Android products weeks faster with strict TypeScript, Redux Toolkit, and 32+ Pure StyleSheet UI primitives.
+            </p>
+            <button
+              class="btn btn-secondary btn-full"
+              type="button"
+              data-open-modal="hire"
+              data-product="Architecture & Starter Kit Inquiry"
+              data-i18n="services.cta"
+            >
+              Get in Touch
+            </button>
+          </div>
+
+          <div class="service-card">
+            <span class="service-num">02</span>
+            <h3 data-i18n="services.s2Title">Kit Customization &amp; API Integration</h3>
+            <p data-i18n="services.s2Desc">
+              Need ShopFlow or VaultPay adapted to your brand tokens, connected to REST APIs, or tailored for Arabic RTL workflows? Reach out for details.
+            </p>
+            <button
+              class="btn btn-secondary btn-full"
+              type="button"
+              data-open-modal="hire"
+              data-product="Kit Customization & API Integration"
+              data-i18n="services.cta"
+            >
+              Get in Touch
+            </button>
+          </div>
+
+          <div class="service-card">
+            <span class="service-num">03</span>
+            <h3 data-i18n="services.s3Title">Technical Consulting &amp; Code Reviews</h3>
+            <p data-i18n="services.s3Desc">
+              Architecture guidance, React Native CLI &amp; Kotlin best practices, UI/UX polish, and App Store / Google Play release readiness.
+            </p>
+            <button
+              class="btn btn-secondary btn-full"
+              type="button"
+              data-open-modal="hire"
+              data-product="Technical Consulting & Code Review"
+              data-i18n="services.cta"
+            >
+              Get in Touch
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Direct Contact Section -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="contact-card">
+          <div class="contact-info">
+            <span class="eyebrow" data-i18n="contact.eyebrow">Direct Contact</span>
+            <h2 class="section-title" style="text-align: start" data-i18n="contact.title">
+              Let's Build Your Next Mobile App Together
+            </h2>
+            <p class="section-desc" style="text-align: start" data-i18n="contact.desc">
+              Reach out directly to Abdelrahman Abdelhakim via WhatsApp, email, or LinkedIn—fast response within 24 hours.
+            </p>
+          </div>
+
+          <div class="contact-links">
+            <a
+              class="contact-pill"
+              href="https://wa.me/2011111152528?text=Hi%20Abdelrahman%2C%20I%20visited%203A%20Digital%20and%20want%20to%20connect."
+              target="_blank"
+              rel="noreferrer"
+            >
+              <span class="contact-icon wa-icon">💬</span>
+              <div>
+                <strong>WhatsApp / Phone</strong>
+                <span dir="ltr">+20 111 115 2528</span>
+              </div>
+            </a>
+
+            <a class="contact-pill" href="mailto:abdelrahman.elgohry22@gmail.com">
+              <span class="contact-icon">✉</span>
+              <div>
+                <strong>Email</strong>
+                <span>abdelrahman.elgohry22@gmail.com</span>
+              </div>
+            </a>
+
+            <a
+              class="contact-pill"
+              href="https://www.linkedin.com/in/abdelrahman-abdelhakim-87141852"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <span class="contact-icon">in</span>
+              <div>
+                <strong>LinkedIn</strong>
+                <span>abdelrahman-abdelhakim-87141852</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#top" class="brand">
+          <span class="brand-mark">3A</span>
+          <span class="brand-text">3A Digital</span>
+        </a>
+        <p data-i18n="footer.tagline">
+          Abdelrahman Abdelhakim • React Native CLI Kits &amp; Mobile Product Engineering (Cairo, Egypt).
+        </p>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/Abdelrahmangohry" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/abdelrahman-abdelhakim-87141852" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a href="https://wa.me/2011111152528" target="_blank" rel="noreferrer">WhatsApp</a>
+        <a href="tel:+201111152528" dir="ltr">+20 111 115 2528</a>
+        <a href="mailto:abdelrahman.elgohry22@gmail.com">abdelrahman.elgohry22@gmail.com</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="year"></span> 3A Digital — Abdelrahman Abdelhakim. All rights reserved.</span>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Quick Button -->
+  <a
+    class="whatsapp-fab"
+    href="https://wa.me/2011111152528?text=Hi%20Abdelrahman%2C%20I%20visited%203A%20Digital%20and%20want%20to%20discuss%20a%20project%20or%20kit."
+    target="_blank"
+    rel="noreferrer"
+    aria-label="Chat on WhatsApp"
+    title="Chat with Abdelrahman on WhatsApp"
+  >
+    💬 <span data-i18n="fab.whatsapp">WhatsApp</span>
+  </a>
+
+  <!-- Fullscreen UI Lightbox Modal -->
+  <div class="modal-backdrop" id="lightboxModal" hidden aria-hidden="true">
+    <div class="lightbox-card" role="dialog" aria-modal="true" aria-labelledby="lightboxCaption">
+      <button class="modal-close" id="closeLightbox" type="button" aria-label="Close">✕</button>
+      <img id="lightboxImg" src="" alt="UI Showcase Fullscreen Preview" />
+      <p id="lightboxCaption" class="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <!-- Interactive Modal (Waitlist & Hire Inquiry) -->
+  <div class="modal-backdrop" id="leadModal" hidden aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="closeModal" type="button" aria-label="Close">✕</button>
+      <span class="tag tag-hot" id="modalBadge">Early Access</span>
+      <h3 id="modalTitle">Join the 3A Digital Waitlist</h3>
+      <p class="modal-desc" id="modalDesc">
+        Reserve your early-bird discount and get notified the moment the kit drops.
+      </p>
+
+      <form id="leadForm" class="lead-form">
+        <input type="hidden" id="leadType" name="type" value="waitlist" />
+
+        <label class="field">
+          <span data-i18n="form.name">Your Name</span>
+          <input type="text" id="leadName" name="name" required placeholder="Alex / Ahmed" />
+        </label>
+
+        <label class="field">
+          <span data-i18n="form.email">Work or Personal Email</span>
+          <input type="email" id="leadEmail" name="email" required placeholder="you@company.com" />
+        </label>
+
+        <label class="field">
+          <span data-i18n="form.interest">Selected Kit / Service</span>
+          <input type="text" id="leadProduct" name="product" readonly />
+        </label>
+
+        <label class="field">
+          <span data-i18n="form.notes">Details (Optional)</span>
+          <textarea
+            id="leadNotes"
+            name="notes"
+            rows="3"
+            placeholder="Tell us about your app, backend stack, or feature request..."
+          ></textarea>
+        </label>
+
+        <button class="btn btn-primary btn-full" type="submit" id="leadSubmitBtn">
+          Reserve Spot
+        </button>
+
+        <a
+          class="btn btn-whatsapp btn-full"
+          id="modalWhatsappBtn"
+          href="https://wa.me/2011111152528"
+          target="_blank"
+          rel="noreferrer"
+          data-i18n="form.whatsappAlt"
+        >
+          Or Send Directly via WhatsApp
+        </a>
+      </form>
+
+      <div class="form-success" id="formSuccess" hidden>
+        <div class="success-icon">✓</div>
+        <h4 data-i18n="form.successTitle">You're on the list!</h4>
+        <p id="formSuccessText" data-i18n="form.successText">
+          Thanks for reaching out to 3A Digital. Abdelrahman will follow up shortly via email or WhatsApp.
+        </p>
+        <button class="btn btn-secondary btn-full" type="button" id="doneModalBtn" data-i18n="form.done">
+          Done
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
