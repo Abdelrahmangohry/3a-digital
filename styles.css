@@ -1251,3 +1251,35 @@ img {
     padding-top: 2.6rem;
   }
 }
+
+
+/* Launch Promo Bar (30% OFF LAUNCH30) */
+.launch-promo-bar {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  margin-top: 1.15rem;
+  padding: 0.65rem 1.15rem;
+  border-radius: 999px;
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.14), rgba(99, 102, 241, 0.16));
+  border: 1px solid rgba(16, 185, 129, 0.45);
+}
+
+.promo-badge {
+  display: inline-block;
+  padding: 0.25rem 0.7rem;
+  border-radius: 999px;
+  background: #10b981;
+  color: #051019;
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+
+.promo-text {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text);
+}
